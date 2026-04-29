@@ -43,7 +43,7 @@ if __name__ == "__main__":
     from step1_load_data import load_data
     from step2_preprocessing import preprocess_data
 
-    df = load_data("clean_data.csv")
+    df = load_data("train_motion_data.csv")
     df = preprocess_data(df)
 
     X_train, X_test, y_train, y_test = feature_engineering(df)

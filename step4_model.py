@@ -75,20 +75,20 @@ if __name__ == "__main__":
     from step2_preprocessing import preprocess_data
     from step3_features import feature_engineering
 
-    # 🔁 Load + preprocess
-    df = load_data("features_data.csv")  # ⚠️ change if needed
+    #  Load + preprocess
+    df = load_data("train_motion_data.csv")  # ⚠️ change if needed
     df = preprocess_data(df)
 
-    # 🔁 Features
+    #  Features
     X_train, X_test, y_train, y_test = feature_engineering(df)
 
-    # 🔁 Train
+    #  Train
     model = train_model(X_train, y_train)
 
-    # 🔁 Evaluate
+    #  Evaluate
     y_pred = evaluate_model(model, X_test, y_test)
 
-    # 🔁 Risk score
+    #  Risk score
     risk = risk_score(model, X_test)
 
     # ==============================
